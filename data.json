@@ -17,15 +17,14 @@
     },
     {
       "platform": "YouTube",
-      "url": "https://www.youtube.com/@lowfade_music"
+      "url": "www.youtube.com/@lowfade_music"
+    },
+    {
+      "platform": "Spotify",
+      "url": "https://open.spotify.com/artist/5nWmgtsLini0ZbA5mBU8RY?si=aujZPWwOTyeMeNLjsKWWow"
     }
   ],
   "links": [
-    {
-      "title": "ikaw parin",
-      "url": "https://youtu.be/t-mg6jbDJTA?si=5XUkpJg5DAiZxgsm",
-      "image": ""
-    },
     {
       "title": "ikaw parin",
       "url": "https://open.spotify.com/track/5pjOgOmpFjgcAObswxYa86?si=aefa279e1a7a4da3",
@@ -39,6 +38,11 @@
     {
       "title": "the one person",
       "url": "https://open.spotify.com/track/1tx2TKQKxYpJ4XUJmbpYxc?si=c8ccd6aea0554409",
+      "image": ""
+    },
+    {
+      "title": "babalik ka paba",
+      "url": "https://open.spotify.com/track/1us69sdI0hFCx7ewCsCCj9?si=a6c5879913f64804",
       "image": ""
     }
   ]
